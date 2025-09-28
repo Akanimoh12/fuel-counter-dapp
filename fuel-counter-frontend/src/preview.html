@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Counter - Modern UI Preview</title>
+    <link rel="stylesheet" href="App.css">
+</head>
+<body>
+    <div id="root">
+        <div class="App">
+            <!-- Header Section -->
+            <div class="header">
+                <h1>Fuel Counter DApp</h1>
+                <p>Connect your Fuel wallet to interact with the smart contract</p>
+            </div>
+
+            <!-- Connection Section (when not connected) -->
+            <div class="connect-section">
+                <button class="connect-btn">Connect Wallet</button>
+                <p class="connect-info">Make sure you have the Fuel Wallet extension installed</p>
+            </div>
+
+            <!-- Connected Section Preview -->
+            <div class="connected-section" style="margin-top: 3rem;">
+                <!-- Account Info -->
+                <div class="account-info">
+                    <h2>🟢 Connected</h2>
+                    <p><strong>Address:</strong></p>
+                    <code>fuel1abc123def456...xyz789</code>
+                    <p><strong>Balance:</strong> 1.5 ETH</p>
+                    <p><strong>Network:</strong> Fuel Testnet</p>
+                    <button class="disconnect-btn">Disconnect</button>
+                </div>
+
+                <!-- Contract Section -->
+                <div class="contract-section">
+                    <h2>Counter Contract</h2>
+                    
+                    <!-- Counter Display -->
+                    <div class="counter-display">
+                        <h3>Current Value</h3>
+                        <div class="counter-value">42</div>
+                        <button class="refresh-btn">Refresh Value</button>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="actions">
+                        <h3>Actions</h3>
+                        <div class="button-group">
+                            <button class="action-btn initialize">Initialize Counter</button>
+                            <button class="action-btn increment">Increment (+1)</button>
+                            <button class="action-btn decrement">Decrement (-1)</button>
+                        </div>
+                    </div>
+
+                    <!-- Contract Info -->
+                    <div class="contract-info">
+                        <h3>Contract Information</h3>
+                        <p><strong>Contract Address:</strong></p>
+                        <code>0xac9b60f58b47e46d6c9d75ec81fae09c812a7590aa1a152cf06cc3f65eba9262</code>
+                        <p><strong>Network:</strong> Fuel Testnet</p>
+                        <p><strong>Explorer:</strong> <a href="#">View on Explorer</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
